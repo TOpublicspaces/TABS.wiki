@@ -1,6 +1,3 @@
-TOpublicspaces 
-is a repository of open source code offered to protect or enhance the public domain.
-
 TABS was initially created at Random Hacks Of Kindness (RHOK2012), a 48 hour hackathon held annually as a means of teaming coding talent with meaningful projects from the community seeking to tackle obstacles of a technical nature.
 
 In 2012 TPSI proposed a project which focused on developing an easier method for citizens to find, and or receive useful updates about, happenings at Toronto City Council meetings. The data we were seeking is posted weekly to the city's website, however it had become obvious from many conversations with our colleagues in the local Social Innovation scene that the city's website toronot.ca/whms was less than forthcoming in the way of timely information, that it could be.

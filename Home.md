@@ -1,8 +1,11 @@
-TABS was initially created at Random Hacks Of Kindness (RHOK2012), a 48 hour hackathon held annually as a means of teaming coding talent with meaningful projects from the community seeking to tackle obstacles of a technical nature.
+TABS was initially created at Random Hacks Of Kindness (RHOK2012), a 48 hour hackathon which teams coding talent with meaningful projects from the community. 
 
-In 2012 TPSI proposed a project which focused on developing an easier method for citizens to find, and or receive useful updates about, happenings at Toronto City Council meetings. The data we were seeking is posted weekly to the city's website, however it had become obvious from many conversations with our colleagues in the local Social Innovation scene that the city's website toronot.ca/whms was less than forthcoming in the way of timely information, that it could be.
+In 2012 TPSI proposed a project aimed at tackling some of the technical obstacles which can prevent citizens from finding information regarding, or receiving useful updates about happenings at Toronto City Council meetings. 
 
-Specifically, the problem lay in the lack of a discreet and reliable service of receiving timely information about meetings being held at Council meetings. In other words, we want to hear about topics that matter to members of TPSI, before it is too late to muster an adequately prepared presence at meetings, and share meaningful background materials to better inform our members as to what is being discussed before the meetings happen, not after.
+The Problem:
+The data we were seeking is already posted weekly to the city's website, however through  many conversations with colleagues in the local Social Innovation scene, it had became obvious that toronto.ca/whms is less forthcoming with information than it could be.
+
+Specifically, the problem lay in the lack of a discreet and reliable service for receiving timely information about the meetings being held at Council. In other words, people want to hear about discussions on important issues, before it is too late do anything about them.  They want to muster adequate presence at deputations, share meaningful background materials or generally better inform themselves and anyone else who wants to participate in civic governance.
 
 The City is obligated to post agendas 7 days priorty to any meeting, as well as post minutes of that meeting after the fact. So, "Surely, it must be easy to access that information in the manner we choose, instead of relying on the combersome methods currently available via the city's system?" is the question representatives of TPSI Jayme Turney and William Cowen posted to the probrammers, web copy editors, graphic designers and general Tech nerds of all types present at RHOK that year. The result of that 48 hour hack is what makes up this current release of TABS.
 
